@@ -254,7 +254,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:20:46.498526"
+    "scraped_at": "2026-12-03T20:45:23.732871"
   },
   {
     "label": "キャンパー鹿児島",
@@ -2639,7 +2639,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:21:06.950331"
+    "scraped_at": "2026-12-03T20:45:42.978258"
   },
   {
     "label": "キャンピングカー",
@@ -4549,7 +4549,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:21:23.363825"
+    "scraped_at": "2026-12-03T20:45:58.007196"
   },
   {
     "label": "トイファクトリー",
@@ -11589,7 +11589,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:22:14.572344"
+    "scraped_at": "2026-12-03T20:46:47.407907"
   },
   {
     "label": "メルセデス S026",
@@ -17280,7 +17280,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:22:55.563730"
+    "scraped_at": "2026-12-03T20:47:27.248794"
   },
   {
     "label": "ベンツ S560",
@@ -17898,7 +17898,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:23:03.698812"
+    "scraped_at": "2026-12-03T20:47:35.838067"
   },
   {
     "label": "メルセデス S019 (2021〜)",
@@ -23608,7 +23608,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:23:46.648835"
+    "scraped_at": "2026-12-03T20:48:14.961867"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -25898,7 +25898,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:24:03.462005"
+    "scraped_at": "2026-12-03T20:48:31.326046"
   },
   {
     "label": "メルセデス S029 (2015〜)",
@@ -41165,7 +41165,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:25:48.847697"
+    "scraped_at": "2026-12-03T20:50:11.482472"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
@@ -41764,21 +41764,21 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7524357291",
+        "car_id": "AU7528334685",
         "detail_url": "",
-        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_001L.JPG",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 AMGレザーエクスクルーシブPKG 21インチマットブラックAW MANUFAKTURプログラム・プラス ガラススライディングルーフ　リラクゼーション機能　ダイヤモンドステッチ　アップルカープレイ　シートベンチレーター",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/890/070/U00054890070/U00054890070_001L.JPG",
         "total_price": "---",
         "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.8万km",
+        "year": "2026(R08)",
+        "mileage": "0.1万km",
         "repair_history": "なし",
-        "inspection": "2028(R10)年09月",
+        "inspection": "車検整備無",
         "warranty": "保証付",
         "displacement": "4000CC",
         "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
-        "area": "神奈川県横浜市鶴見区",
+        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
+        "area": "神奈川県横浜市港南区",
         "color": ""
       },
       {
@@ -42349,6 +42349,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "ロペライオグループ ロペライオさいたま／（株）ロペライオ輸入車を中心に国産車や希少車まで幅広いラインナップよりお車をお選びいただけます",
         "area": "埼玉県戸田市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7524357291",
+        "detail_url": "",
+        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_001L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.8万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年09月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
+        "area": "神奈川県横浜市鶴見区",
         "color": ""
       },
       {
@@ -44082,25 +44101,6 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7528334685",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7528334685/index.html",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 AMGレザーエクスクルーシブPKG 21インチマットブラックAW MANUFAKTURプログラム・プラス ガラススライディングルーフ　リラクゼーション機能　ダイヤモンドステッチ　アップルカープレイ　シートベンチレーター",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/890/070/U00054890070/U00054890070_001L.JPG",
-        "total_price": "3114万円",
-        "base_price": "3098万円",
-        "year": "2026(R08)",
-        "mileage": "0.1万km",
-        "repair_history": "なし",
-        "inspection": "2029(R11)年03月",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
-        "area": "神奈川県横浜市港南区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7550791663",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7550791663/index.html",
         "title": "Gクラス G63 (ISG) 4WD MP202601 AMGナイトパッケージ/マヌファクトゥーアプログラム/21インチアルミホイール/360°カメラ/アンビエントライト64色/MBUXARナビゲーション/Burmesterサラウンドサウンド/ナッパレザーシート/リラクゼーション機能",
@@ -45621,7 +45621,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:26:20.221688"
+    "scraped_at": "2026-12-03T20:50:40.959751"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
@@ -56404,6 +56404,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-03T16:27:33.247661"
+    "scraped_at": "2026-12-03T20:51:56.064746"
   }
 ]
