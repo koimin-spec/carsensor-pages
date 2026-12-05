@@ -254,13 +254,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:16:08.963785"
+    "scraped_at": "2026-12-05T17:39:44.626260"
   },
   {
     "label": "キャンパー鹿児島",
     "url": "https://www.carsensor.net/usedcar/freeword/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E9%B9%BF%E5%85%90%E5%B3%B6/index.html?SORT=2",
-    "total_count": "129",
-    "scraped_count": 129,
+    "total_count": "130",
+    "scraped_count": 130,
     "cars": [
       {
         "search_label": "キャンパー鹿児島",
@@ -1879,6 +1879,25 @@
       },
       {
         "search_label": "キャンパー鹿児島",
+        "car_id": "AU7579364333",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7579364333/index.html",
+        "title": "ボンゴトラック ロータスRV　マンボウANV　4WD リチウム400Ah　発電機　家庭用エアコン　ソーラーパネル　FFヒーター　1500Wインバーター　サイドオーニング　ルーフベント　BSアンテナ　電圧計　ブリッドシート　社外ショック　ワンオーナー",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/081/963/U00055081963/U00055081963_001L.JPG",
+        "total_price": "675万円",
+        "base_price": "659万円",
+        "year": "2020(R02)",
+        "mileage": "5万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "1800CC",
+        "mission": "インパネ4AT",
+        "shop_name": "キャンピングカー買取り販売専門店　Ｃ－ＬＩＦＥ　シーライフ川越店【キャンピングカーのある生活】をご提案致します♪お気軽にご相談下さい！！",
+        "area": "埼玉県川越市",
+        "color": ""
+      },
+      {
+        "search_label": "キャンパー鹿児島",
         "car_id": "AU7578863088",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7578863088/index.html",
         "title": "ハイエースバン キャンパー鹿児島　CKワイルダー 1オーナー　禁煙　セーフティセンス　12Vエアコン　FFヒーター　ツインサブ　ソーラー　外部・走行充電　500Wインバーター　走行時クーラー・ヒーター　LED照明　ナビ　ETC　全周囲カメラ　レカロシート　社外AW",
@@ -2715,12 +2734,12 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:16:28.498058"
+    "scraped_at": "2026-12-05T17:40:01.007502"
   },
   {
     "label": "キャンピングカー",
     "url": "https://www.carsensor.net/usedcar/freeword/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0%E3%82%AB%E3%83%BC/index.html?SORT=21",
-    "total_count": "2947",
+    "total_count": "2948",
     "scraped_count": 100,
     "cars": [
       {
@@ -4625,13 +4644,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:16:44.167690"
+    "scraped_at": "2026-12-05T17:40:14.805703"
   },
   {
     "label": "トイファクトリー",
     "url": "https://www.carsensor.net/usedcar/freeword/%E3%83%88%E3%82%A4%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC/index.html?SORT=2",
-    "total_count": "371",
-    "scraped_count": 371,
+    "total_count": "372",
+    "scraped_count": 372,
     "cars": [
       {
         "search_label": "トイファクトリー",
@@ -8264,6 +8283,25 @@
       },
       {
         "search_label": "トイファクトリー",
+        "car_id": "AU7579364333",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7579364333/index.html",
+        "title": "ボンゴトラック ロータスRV　マンボウANV　4WD リチウム400Ah　発電機　家庭用エアコン　ソーラーパネル　FFヒーター　1500Wインバーター　サイドオーニング　ルーフベント　BSアンテナ　電圧計　ブリッドシート　社外ショック　ワンオーナー",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/081/963/U00055081963/U00055081963_001L.JPG",
+        "total_price": "675万円",
+        "base_price": "659万円",
+        "year": "2020(R02)",
+        "mileage": "5万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "1800CC",
+        "mission": "インパネ4AT",
+        "shop_name": "キャンピングカー買取り販売専門店　Ｃ－ＬＩＦＥ　シーライフ川越店【キャンピングカーのある生活】をご提案致します♪お気軽にご相談下さい！！",
+        "area": "埼玉県川越市",
+        "color": ""
+      },
+      {
+        "search_label": "トイファクトリー",
         "car_id": "AU7578863088",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7578863088/index.html",
         "title": "ハイエースバン キャンパー鹿児島　CKワイルダー 1オーナー　禁煙　セーフティセンス　12Vエアコン　FFヒーター　ツインサブ　ソーラー　外部・走行充電　500Wインバーター　走行時クーラー・ヒーター　LED照明　ナビ　ETC　全周囲カメラ　レカロシート　社外AW",
@@ -11684,7 +11722,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:17:32.220200"
+    "scraped_at": "2026-12-05T17:40:56.409167"
   },
   {
     "label": "メルセデス S026",
@@ -13311,8 +13349,8 @@
         "search_label": "メルセデス S026",
         "car_id": "AU7579024452",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7579024452/index.html",
-        "title": "Vクラス V220 d スポーツ ロング ディーゼルターボ パノラマSR　Burmester　レーダーセーフティ　ACC　純正ナビ　TV　360°　純正19インチAW　LED　アンビエントライト　電動リアゲート　黒革　メモリ付きパワーシート　シートヒーター",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/078/156/UZ0055078156/UZ0055078156_001L.JPG",
+        "title": "Vクラス V220 d スポーツ ロング ディーゼルターボ パノラマSR　Burmester　レーダーセーフティ　ACC　純正ナビ　TV　360°　純19インチAW　LEDヘッドライト　アンビエントライト　電動リアゲート　黒革　メモリ付きパワーシート　シートヒーター クリアランスソナー",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/078/156/UZ0055078156/UZ0055078156_002L.JPG",
         "total_price": "429万円",
         "base_price": "418万円",
         "year": "2019(R01)",
@@ -17280,7 +17318,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:18:11.022326"
+    "scraped_at": "2026-12-05T17:41:29.336172"
   },
   {
     "label": "ベンツ S560",
@@ -17898,7 +17936,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:18:19.084253"
+    "scraped_at": "2026-12-05T17:41:36.050878"
   },
   {
     "label": "メルセデス S019 (2021〜)",
@@ -23893,7 +23931,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:18:59.690327"
+    "scraped_at": "2026-12-05T17:42:12.379081"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -26278,13 +26316,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:19:18.857818"
+    "scraped_at": "2026-12-05T17:42:29.424462"
   },
   {
     "label": "メルセデス S029 (2015〜)",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&SORT=22&CARC=ME_S029&YMIN=2015",
-    "total_count": "826",
-    "scraped_count": 826,
+    "total_count": "825",
+    "scraped_count": 825,
     "cars": [
       {
         "search_label": "メルセデス S029 (2015〜)",
@@ -27937,6 +27975,25 @@
         "mission": "フロアMTモード付7AT",
         "shop_name": "（株）アビックス埼玉 ＡＶＩＸ　ＩＭＰＯＲＴ　鶴ヶ島インター店■神戸市西区に【神戸西店】NewOpen！　■全国20店舗　■グループ総在庫800台以上",
         "area": "埼玉県日高市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S029 (2015〜)",
+        "car_id": "AU7579203222",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7579203222/index.html",
+        "title": "Gクラス G350d ロング ディーゼルターボ 4WD ラグジュアリーPKG　ワンオーナー　Dターボ　3デフロック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/080/972/U00055080972/U00055080972_001L.JPG",
+        "total_price": "689万円",
+        "base_price": "669万円",
+        "year": "2017(H29)",
+        "mileage": "6.8万km",
+        "repair_history": "なし",
+        "inspection": "車検整備無",
+        "warranty": "保証無",
+        "displacement": "3000CC",
+        "mission": "フロアMTモード付7AT",
+        "shop_name": "ｉＳ　ＬＡＲＧＡ自動車・中古車販売のあいえすグループは国産車はもちろん、輸入車・外車もお任せ！",
+        "area": "広島県三原市",
         "color": ""
       },
       {
@@ -31064,7 +31121,7 @@
         "total_price": "1268万円",
         "base_price": "1258万円",
         "year": "2022(R04)",
-        "mileage": "3.7万km",
+        "mileage": "3.9万km",
         "repair_history": "なし",
         "inspection": "2027(R09)年04月",
         "warranty": "保証付",
@@ -39854,25 +39911,6 @@
       },
       {
         "search_label": "メルセデス S029 (2015〜)",
-        "car_id": "AU7405105882",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7405105882/index.html",
-        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202502 1オーナー・トラバーチンベージュ・MANUFAKTURプログラム・MANUFAKTURプログラム+・MANUFAKTURベージュシートベルト・ナイトPKG・AMGラインエクステリア・ダイヤステッチレザー・20インチAW",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/466/769/U00054466769/U00054466769_001L.JPG",
-        "total_price": "2162万円",
-        "base_price": "2148万円",
-        "year": "2025(R07)",
-        "mileage": "0.3万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年07月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＵＲＡＷＡ－ＨＩＧＡＳＨＩbond group",
-        "area": "埼玉県さいたま市緑区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S029 (2015〜)",
         "car_id": "AU7460828583",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7460828583/index.html",
         "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202601 ワンオーナー　MANUFAKTURプログラム　MANUFAKTURプログラム・プラス　MANUFAKTURボディ同色スペアタイヤリング　ナイトパッケージ　ガラススライディングルーフ",
@@ -41564,25 +41602,6 @@
       },
       {
         "search_label": "メルセデス S029 (2015〜)",
-        "car_id": "AU7500554655",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7500554655/index.html",
-        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202601 Edition MANUFAKTUR Icon・限定車・1オーナー・ナッパレザー・ダイヤモンドステッチ・各ライトブラックスモーク仕様・AMG20インチAW・サンルーフ・ブルメスター",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/793/202/U00054793202/U00054793202_001L.JPG",
-        "total_price": "応談万円",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.9万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年09月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＵＲＡＷＡ－ＨＩＧＡＳＨＩbond group",
-        "area": "埼玉県さいたま市緑区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S029 (2015〜)",
         "car_id": "AU2116425215",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU2116425215/index.html",
         "title": "Gクラス G550 4x4スクエアード 4WD デジーノミステックホワイトII",
@@ -41982,13 +42001,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:21:06.522056"
+    "scraped_at": "2026-12-05T17:43:57.724061"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&LP=AM_S022&SORT=2&CARC=AM_S022&YMIN=2019",
-    "total_count": "234",
-    "scraped_count": 234,
+    "total_count": "235",
+    "scraped_count": 235,
     "cars": [
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
@@ -45830,6 +45849,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7535047311",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7535047311/index.html",
+        "title": "Gクラス G63 (ISG) 4WD MP202602 左ハンドル MANUFAKTURプログラム・プラス AMGナイトパッケージ MANUFAKTURインテリアプラス・パッケージ プラチナホワイト / ブラック AMGカーボンファイバーインテリアトリム 22インチAMGアルミホイール",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/916/770/U00054916770/U00054916770_001L.JPG",
+        "total_price": "3594万円",
+        "base_price": "3580万円",
+        "year": "2026(R08)",
+        "mileage": "26km",
+        "repair_history": "なし",
+        "inspection": "2029(R11)年10月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＳＡＫＡＷＡリフト2基完備の整備工場併設！整備にカスタムもお気軽にご相談ください。",
+        "area": "埼玉県さいたま市桜区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7315897286",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7315897286/index.html",
         "title": "Gクラス G63 (ISG) 4WD MP202502 新型/左H/G63 ISG/カラハリゴールドマグノ/WALD24in/純正有AMG TOKYO SETAGAYAオーダー車両/G MANUFAKTUR Kalahari gold magno (677U)/ナッパレザー製MANUFAKTURシート/単色/マカラベージュ(925A)",
@@ -45845,25 +45883,6 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "ロッソ・アーレア自社認証工場、車検整備カスタム等もご相談ください。特別低金利ローン実施中3.5%から",
         "area": "北海道札幌市白石区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7535047311",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7535047311/index.html",
-        "title": "Gクラス G63 (ISG) 4WD MP202602 左ハンドル MANUFAKTURプログラム・プラス AMGナイトパッケージ MANUFAKTURインテリアプラス・パッケージ プラチナホワイト / ブラック AMGカーボンファイバーインテリアトリム 22インチAMGアルミホイール",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/916/770/U00054916770/U00054916770_001L.JPG",
-        "total_price": "3659万円",
-        "base_price": "3640万円",
-        "year": "2026(R08)",
-        "mileage": "26km",
-        "repair_history": "なし",
-        "inspection": "2029(R11)年10月",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＳＡＫＡＷＡリフト2基完備の整備工場併設！整備にカスタムもお気軽にご相談ください。",
-        "area": "埼玉県さいたま市桜区",
         "color": ""
       },
       {
@@ -46305,6 +46324,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7579206362",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7579206362/index.html",
+        "title": "Gクラス G63 (ISG) 4WD MP202602 MY202602 左ハンドル 走行45km AMGナイトPKG AMGカーボンファイバーインテリアトリム AMG21インチアルミホイール MANUFAKTURインテリアプラスPKG MANUFAKTURプログラムプラス",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/079/949/U00055079949/U00055079949_001L.JPG",
+        "total_price": "応談万円",
+        "base_price": "---",
+        "year": "2026(R08)",
+        "mileage": "45km",
+        "repair_history": "なし",
+        "inspection": "2029(R11)年10月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "モリタモーター御来場の際は大変お手数では御座いますが、予め御連絡を頂戴出来ましたら幸いです。",
+        "area": "東京都港区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7576631332",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7576631332/index.html",
         "title": "Gクラス G63 ブラック アクセント エディション (ISG) 4WD MP202502 1/60・MANUFAKTUR・ブラックランニングボード・オパリスホワイトマグノ・プラチナホワイト/ブラック2トン内装・ナイトブラックマグノルーフ・ナイトブラックマグノバンパー/ホイールアーチ・AMGブラックキャリパー",
@@ -46438,13 +46476,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:21:36.851892"
+    "scraped_at": "2026-12-05T17:44:23.264004"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
     "url": "https://www.carsensor.net/usedcar/bME/s029/index.html?YMIN=2020&LP=ME_S029&SORT=2",
-    "total_count": "585",
-    "scraped_count": 585,
+    "total_count": "583",
+    "scraped_count": 583,
     "cars": [
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
@@ -47424,7 +47462,7 @@
         "total_price": "1268万円",
         "base_price": "1258万円",
         "year": "2022(R04)",
-        "mileage": "3.7万km",
+        "mileage": "3.9万km",
         "repair_history": "なし",
         "inspection": "2027(R09)年04月",
         "warranty": "保証付",
@@ -55720,25 +55758,6 @@
       },
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
-        "car_id": "AU7405105882",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7405105882/index.html",
-        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202502 1オーナー・トラバーチンベージュ・MANUFAKTURプログラム・MANUFAKTURプログラム+・MANUFAKTURベージュシートベルト・ナイトPKG・AMGラインエクステリア・ダイヤステッチレザー・20インチAW",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/466/769/U00054466769/U00054466769_001L.JPG",
-        "total_price": "2162万円",
-        "base_price": "2148万円",
-        "year": "2025(R07)",
-        "mileage": "0.3万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年07月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＵＲＡＷＡ－ＨＩＧＡＳＨＩbond group",
-        "area": "埼玉県さいたま市緑区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス ME_S029 (2020〜)",
         "car_id": "AU7460828583",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7460828583/index.html",
         "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202601 ワンオーナー　MANUFAKTURプログラム　MANUFAKTURプログラム・プラス　MANUFAKTURボディ同色スペアタイヤリング　ナイトパッケージ　ガラススライディングルーフ",
@@ -57316,25 +57335,6 @@
       },
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
-        "car_id": "AU7500554655",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7500554655/index.html",
-        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202601 Edition MANUFAKTUR Icon・限定車・1オーナー・ナッパレザー・ダイヤモンドステッチ・各ライトブラックスモーク仕様・AMG20インチAW・サンルーフ・ブルメスター",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/793/202/U00054793202/U00054793202_001L.JPG",
-        "total_price": "応談万円",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.9万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年09月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ｂｏｎｄ　ｃａｒｓ　ＵＲＡＷＡ－ＨＩＧＡＳＨＩbond group",
-        "area": "埼玉県さいたま市緑区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス ME_S029 (2020〜)",
         "car_id": "AU7526681436",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7526681436/index.html",
         "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202601 ナイトパッケージ MANUFAKTURプログラム MANUFAKTURプログラムプラス プラチナホワイトインテリア ツートーンステアリング Burmester3Dサラウンド サンルーフ 360°カメラ 純正ドラレコ AMG20AW AMGフロアマット",
@@ -57563,6 +57563,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-05T11:22:50.835244"
+    "scraped_at": "2026-12-05T17:45:28.262471"
   }
 ]
