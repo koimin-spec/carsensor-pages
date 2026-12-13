@@ -235,7 +235,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:27:59.852395"
+    "scraped_at": "2026-12-13T00:47:06.470029"
   },
   {
     "label": "キャンパー鹿児島",
@@ -2829,7 +2829,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:28:18.624824"
+    "scraped_at": "2026-12-13T00:47:24.607394"
   },
   {
     "label": "キャンピングカー",
@@ -4739,7 +4739,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:28:34.407001"
+    "scraped_at": "2026-12-13T00:47:38.767053"
   },
   {
     "label": "トイファクトリー",
@@ -11931,7 +11931,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:29:22.379278"
+    "scraped_at": "2026-12-13T00:48:21.863127"
   },
   {
     "label": "メルセデス S026",
@@ -13556,25 +13556,6 @@
       },
       {
         "search_label": "メルセデス S026",
-        "car_id": "AU7326030062",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7326030062/index.html",
-        "title": "Vクラス V220 d アバンギャルド ディーゼルターボ レーダーセーフティパッケージ/フリップダウンモニター/純正ナビ地デジ/全方位カメラ/Appleカープレイ/Androidオート/両側電動スライドドア/電動リヤゲート/LEDライト/レザーシート/シートヒーター/6か月保証付き",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/128/681/UJ0054128681/UJ0054128681_003L.JPG",
-        "total_price": "419万円",
-        "base_price": "409万円",
-        "year": "2021(R03)",
-        "mileage": "6.4万km",
-        "repair_history": "なし",
-        "inspection": "車検整備付",
-        "warranty": "保証付",
-        "displacement": "2100CC",
-        "mission": "コラムMTモード付7AT",
-        "shop_name": "ＳＫＹ　ＤＲＥＡＭ★外車の事ならすべてお任せ下さい！★ 安心で格安のお車をご案内致します！！",
-        "area": "埼玉県川口市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S026",
         "car_id": "AU7537440361",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7537440361/index.html",
         "title": "Vクラス V220 d スポーツ ディーゼルターボ 禁煙車　レーダーセーフティPKG　黒革シート　ALPINE製フリップダウンモニター　360°カメラ　純正ナビTV　地デジ　M付きパワーシート　シートヒーター　ブラインドスポットアシスト　レーンアシスト　ドラレコ　ETC",
@@ -13590,6 +13571,25 @@
         "mission": "コラムMTモード付7AT",
         "shop_name": "（株）ジョブカーズ インポート店ジョブカーズ輸入車専門店！！",
         "area": "大阪府枚方市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S026",
+        "car_id": "AU7326030062",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7326030062/index.html",
+        "title": "Vクラス V220 d アバンギャルド ディーゼルターボ レーダーセーフティパッケージ/フリップダウンモニター/純正ナビ地デジ/全方位カメラ/Appleカープレイ/Androidオート/両側電動スライドドア/電動リヤゲート/LEDライト/レザーシート/シートヒーター/6か月保証付き",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/128/681/UJ0054128681/UJ0054128681_003L.JPG",
+        "total_price": "419万円",
+        "base_price": "409万円",
+        "year": "2021(R03)",
+        "mileage": "6.4万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "2100CC",
+        "mission": "コラムMTモード付7AT",
+        "shop_name": "ＳＫＹ　ＤＲＥＡＭ★外車の事ならすべてお任せ下さい！★ 安心で格安のお車をご案内致します！！",
+        "area": "埼玉県川口市",
         "color": ""
       },
       {
@@ -17584,7 +17584,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:30:00.188514"
+    "scraped_at": "2026-12-13T00:48:55.492397"
   },
   {
     "label": "ベンツ S560",
@@ -18240,13 +18240,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:30:08.148383"
+    "scraped_at": "2026-12-13T00:49:02.674759"
   },
   {
     "label": "メルセデス S019 (2021〜)",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&SORT=22&CARC=ME_S019&YMIN=2021",
-    "total_count": "328",
-    "scraped_count": 328,
+    "total_count": "329",
+    "scraped_count": 329,
     "cars": [
       {
         "search_label": "メルセデス S019 (2021〜)",
@@ -18744,6 +18744,25 @@
       },
       {
         "search_label": "メルセデス S019 (2021〜)",
+        "car_id": "AU7595542490",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7595542490/index.html",
+        "title": "Sクラス S500 4マチック AMGライン (ISG搭載モデル) 4WD /AMGライン/レザーエクスクルーシブパッケージ/パノラミックスライディングルーフ/ホワイト系ナッパレザーシート/ブルメスターサラウンドサウンド/AMGマルチスポークAW/360°カメラ/Pアシスト",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/158/850/U00055158850/U00055158850_001L.JPG",
+        "total_price": "680万円",
+        "base_price": "673万円",
+        "year": "2021(R03)",
+        "mileage": "5.7万km",
+        "repair_history": "なし",
+        "inspection": "2027(R09)年02月",
+        "warranty": "保証無",
+        "displacement": "3000CC",
+        "mission": "コラム9AT",
+        "shop_name": "株式会社ＳＴオートトレーディング",
+        "area": "岡山県倉敷市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S019 (2021〜)",
         "car_id": "AU7525932127",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7525932127/index.html",
         "title": "Sクラス S400 d 4マチック AMGラインパッケージ ディーゼルターボ 4WD MP202202 レザーEXC　ベーシックPKG　パノラマSR　純正ナビ　360°カメラ　ACC　レザーシート　シートヒーター　ベンチレーター　LEDヘッドライト　ハイビームアシスト　HUD　Burmesterサウンド　電動リアゲート　ドラレコ",
@@ -18801,25 +18820,6 @@
       },
       {
         "search_label": "メルセデス S019 (2021〜)",
-        "car_id": "AU7574436725",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7574436725/index.html",
-        "title": "Sクラス S500 4マチック AMGライン (ISG搭載モデル) 4WD ISG搭載 レザーエクスクルーシブPKG　ベーシックPKG　レーダーセーフティPKG パノラマSR ブラウンナッパレザー レーダーセーフティPKG LED 純正ナビ　地デジ　360°カメラ HUD 3Dコクピット AMG20AW 禁煙 正規D車",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/053/389/U00055053389/U00055053389_001L.JPG",
-        "total_price": "688万円",
-        "base_price": "678万円",
-        "year": "2021(R03)",
-        "mileage": "3.8万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年03月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "アビックス大阪（株） ＡＶＩＸ　ＩＭＰＯＲＴ　神戸西店■神戸市西区に【神戸西店】NewOpen！　■全国20店舗　■グループ総在庫800台以上",
-        "area": "兵庫県神戸市西区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S019 (2021〜)",
         "car_id": "AU7456100011",
         "detail_url": "",
         "title": "Sクラス S450d 4マチック AMGラインパッケージ(ISG搭載モデル) ディーゼルターボ 4WD MP202401 パフュームアトマイザー　ヘッドアップディスプレイ　レーダーセーフティーパッケージ　アンビエントライト　LEDヘッドライト　シートヒーター　メモリー付きパワーシート　360°カメラシステム",
@@ -18854,6 +18854,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "メルセデス・ベンツ世田谷南サーティファイドカーセンター店舗総在庫80台！環状八号線沿いの好立地で認定中古車をご覧頂けます。",
         "area": "東京都世田谷区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S019 (2021〜)",
+        "car_id": "AU7574436725",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7574436725/index.html",
+        "title": "Sクラス S500 4マチック AMGライン (ISG搭載モデル) 4WD ISG搭載 レザーエクスクルーシブPKG　ベーシックPKG　レーダーセーフティPKG パノラマSR ブラウンナッパレザー レーダーセーフティPKG LED 純正ナビ　地デジ　360°カメラ HUD 3Dコクピット AMG20AW 禁煙 正規D車",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/053/389/U00055053389/U00055053389_001L.JPG",
+        "total_price": "688万円",
+        "base_price": "678万円",
+        "year": "2021(R03)",
+        "mileage": "3.8万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年03月",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "アビックス大阪（株） ＡＶＩＸ　ＩＭＰＯＲＴ　神戸西店■神戸市西区に【神戸西店】NewOpen！　■全国20店舗　■グループ総在庫800台以上",
+        "area": "兵庫県神戸市西区",
         "color": ""
       },
       {
@@ -21385,25 +21404,6 @@
       },
       {
         "search_label": "メルセデス S019 (2021〜)",
-        "car_id": "AU7263978229",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7263978229/index.html",
-        "title": "Sクラス S500 4マチック ロング ファースト エディション AMGライン (ISG搭載モデル) 4WD 限定540台 リアコンフォート デジタルインナーミラー アクティブアンビエント 3Dコックピット　21AW",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/849/202/U00053849202/U00053849202_008L.JPG",
-        "total_price": "928万円",
-        "base_price": "915万円",
-        "year": "2021(R03)",
-        "mileage": "2.2万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年04月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "エクシブコーポレーション大阪で創業40年、安心と実績のエクシブへ。上質車を取り揃え高品質な１台をお客様へ。",
-        "area": "大阪府門真市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S019 (2021〜)",
         "car_id": "AU7590776242",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7590776242/index.html",
         "title": "Sクラス S500 4マチック ロング AMGライン (ISG搭載モデル) 4WD AMGライン　リアコンフォートパッケージ　シエナブラウン内装　ヘッドアップディスプレイ　全席シートヒーターベンチレーション",
@@ -21419,6 +21419,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "８１ＧＡＬＬＥＲＹ　岡山店輸入車のプロとしてお客様のニーズに合わせ、より良いご提案をさせていただきます。",
         "area": "岡山県岡山市東区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S019 (2021〜)",
+        "car_id": "AU7263978229",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7263978229/index.html",
+        "title": "Sクラス S500 4マチック ロング ファースト エディション AMGライン (ISG搭載モデル) 4WD 限定540台 リアコンフォート デジタルインナーミラー アクティブアンビエント 3Dコックピット　21AW",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/849/202/U00053849202/U00053849202_008L.JPG",
+        "total_price": "928万円",
+        "base_price": "915万円",
+        "year": "2021(R03)",
+        "mileage": "2.2万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年04月",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "エクシブコーポレーション大阪で創業40年、安心と実績のエクシブへ。上質車を取り揃え高品質な１台をお客様へ。",
+        "area": "大阪府門真市",
         "color": ""
       },
       {
@@ -24482,7 +24501,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:30:49.279021"
+    "scraped_at": "2026-12-13T00:49:39.895094"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -25518,25 +25537,6 @@
       },
       {
         "search_label": "メルセデス S019 ロング (2021〜)",
-        "car_id": "AU7263978229",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7263978229/index.html",
-        "title": "Sクラス S500 4マチック ロング ファースト エディション AMGライン (ISG搭載モデル) 4WD 限定540台 リアコンフォート デジタルインナーミラー アクティブアンビエント 3Dコックピット　21AW",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/849/202/U00053849202/U00053849202_008L.JPG",
-        "total_price": "928万円",
-        "base_price": "915万円",
-        "year": "2021(R03)",
-        "mileage": "2.2万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年04月",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "エクシブコーポレーション大阪で創業40年、安心と実績のエクシブへ。上質車を取り揃え高品質な１台をお客様へ。",
-        "area": "大阪府門真市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S019 ロング (2021〜)",
         "car_id": "AU7590776242",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7590776242/index.html",
         "title": "Sクラス S500 4マチック ロング AMGライン (ISG搭載モデル) 4WD AMGライン　リアコンフォートパッケージ　シエナブラウン内装　ヘッドアップディスプレイ　全席シートヒーターベンチレーション",
@@ -25552,6 +25552,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "８１ＧＡＬＬＥＲＹ　岡山店輸入車のプロとしてお客様のニーズに合わせ、より良いご提案をさせていただきます。",
         "area": "岡山県岡山市東区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S019 ロング (2021〜)",
+        "car_id": "AU7263978229",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7263978229/index.html",
+        "title": "Sクラス S500 4マチック ロング ファースト エディション AMGライン (ISG搭載モデル) 4WD 限定540台 リアコンフォート デジタルインナーミラー アクティブアンビエント 3Dコックピット　21AW",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/849/202/U00053849202/U00053849202_008L.JPG",
+        "total_price": "928万円",
+        "base_price": "915万円",
+        "year": "2021(R03)",
+        "mileage": "2.2万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年04月",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "エクシブコーポレーション大阪で創業40年、安心と実績のエクシブへ。上質車を取り揃え高品質な１台をお客様へ。",
+        "area": "大阪府門真市",
         "color": ""
       },
       {
@@ -26943,7 +26962,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:31:08.191527"
+    "scraped_at": "2026-12-13T00:49:57.955214"
   },
   {
     "label": "メルセデス S029 (2015〜)",
@@ -27808,6 +27827,25 @@
       },
       {
         "search_label": "メルセデス S029 (2015〜)",
+        "car_id": "AU7590772451",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7590772451/index.html",
+        "title": "Gクラス G350 ブルーテック エディション ゼブラ ディーゼルターボ 4WD M・ベンツ G350　ブルーテックエディション　ゼブラ 限定車　レザーパワーシート　シートヒーター　ドラレコ　ETC　サンルーフ　パドルシフト　右ハンドル",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/136/333/U00055136333/U00055136333_001L.JPG",
+        "total_price": "599万円",
+        "base_price": "592万円",
+        "year": "2015(H27)",
+        "mileage": "9.6万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "フロアMTモード付7AT",
+        "shop_name": "スカイコネクト　スカイリテイル株式会社厳選した優良輸入車を取り揃え愛車の買取も強化して皆様のご来店をお待ちしております",
+        "area": "熊本県熊本市南区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S029 (2015〜)",
         "car_id": "AU7074293282",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7074293282/index.html",
         "title": "Gクラス G350 ブルーテック ロング ディーゼルターボ 4WD ラグジュアリーパッケージ　スライディングサンルーフ　　TVキャンセラー　黒革シート　アダプティブクルーズコントロール　パワーシート　シートヒーター　純正ナビ　Bluetooth接続　バックカメラ　ETC",
@@ -27842,25 +27880,6 @@
         "mission": "フロアMTモード付7AT",
         "shop_name": "ダビオ御影本店／グローバルジャパンお探しのメルセデスがきっと見つかる！高品質車両をお求め安い価格でご提供します。",
         "area": "兵庫県神戸市東灘区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S029 (2015〜)",
-        "car_id": "AU7590772451",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7590772451/index.html",
-        "title": "Gクラス G350 ブルーテック エディション ゼブラ ディーゼルターボ 4WD M・ベンツ G350　ブルーテックエディション　ゼブラ 限定車　レザーパワーシート　シートヒーター　ドラレコ　ETC　サンルーフ　パドルシフト　右ハンドル",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/136/333/U00055136333/U00055136333_001L.JPG",
-        "total_price": "599万円",
-        "base_price": "592万円",
-        "year": "2015(H27)",
-        "mileage": "9.6万km",
-        "repair_history": "なし",
-        "inspection": "車検整備付",
-        "warranty": "保証付",
-        "displacement": "3000CC",
-        "mission": "フロアMTモード付7AT",
-        "shop_name": "スカイコネクト　スカイリテイル株式会社厳選した優良輸入車を取り揃え愛車の買取も強化して皆様のご来店をお待ちしております",
-        "area": "熊本県熊本市南区",
         "color": ""
       },
       {
@@ -31000,25 +31019,6 @@
       },
       {
         "search_label": "メルセデス S029 (2015〜)",
-        "car_id": "AU7558705081",
-        "detail_url": "",
-        "title": "Gクラス G400d ディーゼルターボ 4WD レーダーセーフティパッケージ　ラグジュアリーパッケージ　アダプティブダンピングシステム　360度カメラ　本革仕様　64色アンビエントライト　認定中古車保証2年",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/995/925/U00054995925/U00054995925_001L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2021(R03)",
-        "mileage": "3.3万km",
-        "repair_history": "なし",
-        "inspection": "車検整備付",
-        "warranty": "保証無",
-        "displacement": "3000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
-        "area": "神奈川県川崎市麻生区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデス S029 (2015〜)",
         "car_id": "AU7177323678",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7177323678/index.html",
         "title": "Gクラス G350d AMGライン ディーゼルターボ 4WD WALDブラックパイソンエアロ WALD22インチアルミ ラグジュアリーパッケージ　サンルーフ Brumesterサウンド ブラックレザー シートヒーター アダプティブダンピングシステム ACC サラウンドビューカメラ",
@@ -31965,6 +31965,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "ＳａｎＡｉ　Ａｕｔｏｍｏｂｉｌｅｓ　Ｉｎｃ．　サンアイ自動車【販売も修理もサンアイ自動車にお任せ！】",
         "area": "愛知県名古屋市緑区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S029 (2015〜)",
+        "car_id": "AU7558705081",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7558705081/index.html",
+        "title": "Gクラス G400d ディーゼルターボ 4WD レーダーセーフティパッケージ　ラグジュアリーパッケージ　アダプティブダンピングシステム　360度カメラ　本革仕様　64色アンビエントライト　認定中古車保証2年",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/995/925/U00054995925/U00054995925_001L.JPG",
+        "total_price": "1263万円",
+        "base_price": "1248万円",
+        "year": "2021(R03)",
+        "mileage": "3.3万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
+        "area": "神奈川県川崎市麻生区",
         "color": ""
       },
       {
@@ -42875,7 +42894,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:32:48.694936"
+    "scraped_at": "2026-12-13T00:51:35.680185"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
@@ -43455,25 +43474,6 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7570043767",
-        "detail_url": "",
-        "title": "Gクラス G63 4WD マヌファクトゥーアプログラム/AMGナイトパッケージ/21インチアルミホイール/360°カメラ/アンビエントライト64色/Burmesterサラウンドサウンド/本革ナッパレザー/MBUX/フルレザー仕様/リラクゼーション機能",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/035/637/U00055035637/U00055035637_001L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2024(R06)",
-        "mileage": "3.5万km",
-        "repair_history": "なし",
-        "inspection": "車検整備付",
-        "warranty": "保証無",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
-        "area": "神奈川県川崎市麻生区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7528334685",
         "detail_url": "",
         "title": "Gクラス G63 (ISG) 4WD MP202601 AMGレザーエクスクルーシブPKG 21インチマットブラックAW MANUFAKTURプログラム・プラス ガラススライディングルーフ　リラクゼーション機能　ダイヤモンドステッチ　アップルカープレイ　シートベンチレーター",
@@ -43489,6 +43489,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
         "area": "神奈川県横浜市港南区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7570043767",
+        "detail_url": "",
+        "title": "Gクラス G63 4WD マヌファクトゥーアプログラム/AMGナイトパッケージ/21インチアルミホイール/360°カメラ/アンビエントライト64色/Burmesterサラウンドサウンド/本革ナッパレザー/MBUX/フルレザー仕様/リラクゼーション機能",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/035/637/U00055035637/U00055035637_001L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2024(R06)",
+        "mileage": "3.5万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証無",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
+        "area": "神奈川県川崎市麻生区",
         "color": ""
       },
       {
@@ -44513,7 +44532,7 @@
         "warranty": "保証無",
         "displacement": "4000CC",
         "mission": "コラム9AT",
-        "shop_name": "ＪＳ　ｍｏｔｏｒｓ国産車から輸入車まで幅広くお取り扱いしています！",
+        "shop_name": "ＪＳ　ｍｏｔｏｒｓ岐阜の中古車販売店『JSモータース』です☆",
         "area": "岐阜県瑞穂市",
         "color": ""
       },
@@ -44610,44 +44629,6 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "ガリバー 津島店無料電話は24時間ご案内！！全国のガリバー在庫も見たい方は一括照会が可能です！",
         "area": "愛知県津島市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7582797359",
-        "detail_url": "",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 MANUFAKTURグリーンヘルマグノ/ガラススライディングルーフ/ステアリングヒーター/AMGカーボンエクステリアパッケージ/AMGナイトエクステリアパッケージ/Burmester3Dサウンド/AMGブラックブレーキキャリパー",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/098/326/U00055098326/U00055098326_001L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2026(R08)",
-        "mileage": "0.1万km",
-        "repair_history": "なし",
-        "inspection": "車検整備無",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ世田谷南サーティファイドカーセンター店舗総在庫80台！環状八号線沿いの好立地で認定中古車をご覧頂けます。",
-        "area": "東京都世田谷区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7524357291",
-        "detail_url": "",
-        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_002L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.8万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年09月",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
-        "area": "神奈川県横浜市鶴見区",
         "color": ""
       },
       {
@@ -45788,6 +45769,44 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "メルセデス・ベンツ伊丹サーティファイドカーセンター正規販売店ならではの厳選された豊富な品揃えと安心をお届け致します。",
         "area": "兵庫県伊丹市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7582797359",
+        "detail_url": "",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 MANUFAKTURグリーンヘルマグノ/ガラススライディングルーフ/ステアリングヒーター/AMGカーボンエクステリアパッケージ/AMGナイトエクステリアパッケージ/Burmester3Dサウンド/AMGブラックブレーキキャリパー",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/098/326/U00055098326/U00055098326_001L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2026(R08)",
+        "mileage": "0.1万km",
+        "repair_history": "なし",
+        "inspection": "車検整備無",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ世田谷南サーティファイドカーセンター店舗総在庫80台！環状八号線沿いの好立地で認定中古車をご覧頂けます。",
+        "area": "東京都世田谷区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7524357291",
+        "detail_url": "",
+        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_002L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.8万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年09月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
+        "area": "神奈川県横浜市鶴見区",
         "color": ""
       },
       {
@@ -47179,25 +47198,6 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7404803574",
-        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7404803574/index.html",
-        "title": "Gクラス G63 (ISG) 4WD MP202502 BRABUS　WIDESTARキットカスタム2600万　ヴィンテージブルー　電動サイドステップ　ローダウン　BRABUSペダルセット/フロアマット　イージークローザー　デジタルインナーミラー　低ダスト",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/463/114/UJ0054463114/UJ0054463114_001L.JPG",
-        "total_price": "応談万円",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "1万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年06月",
-        "warranty": "無(有償あり)",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "ＥＸＣＥＬＬＥＮＴ　ＯＳＡＫＡ国産車・輸入車高価買取　上質なお車をロープライスにてご提供させて頂きます。",
-        "area": "大阪府東大阪市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7479969590",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7479969590/index.html",
         "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD BRABUS　WIDESTARキットカスタム　2600万　BRABUSMONOBLOCK24AW　電動サイドステップ　ローダウン　BRABUSペダルセット/フロアマット　イージークローザー　低ダスト",
@@ -47369,6 +47369,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7404803574",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7404803574/index.html",
+        "title": "Gクラス G63 (ISG) 4WD MP202502 BRABUS　WIDESTARキットカスタム2600万　ヴィンテージブルー　電動サイドステップ　ローダウン　BRABUSペダルセット/フロアマット　イージークローザー　デジタルインナーミラー　低ダスト",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/463/114/UJ0054463114/UJ0054463114_001L.JPG",
+        "total_price": "応談万円",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "1万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年06月",
+        "warranty": "無(有償あり)",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "ＥＸＣＥＬＬＥＮＴ　ＯＳＡＫＡ国産車・輸入車高価買取　上質なお車をロープライスにてご提供させて頂きます。",
+        "area": "大阪府東大阪市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU6761992850",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU6761992850/index.html",
         "title": "Gクラス G63 4WD 左ハンドル",
@@ -47502,7 +47521,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:33:24.590933"
+    "scraped_at": "2026-12-13T00:52:07.555110"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
@@ -58608,6 +58627,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-12T17:34:38.317122"
+    "scraped_at": "2026-12-13T00:53:14.566333"
   }
 ]
