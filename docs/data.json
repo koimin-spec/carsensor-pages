@@ -273,7 +273,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:10:18.859249"
+    "scraped_at": "2026-12-25T19:37:50.066165"
   },
   {
     "label": "キャンパー鹿児島",
@@ -3038,7 +3038,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:10:35.384320"
+    "scraped_at": "2026-12-25T19:38:08.571544"
   },
   {
     "label": "キャンピングカー",
@@ -4948,7 +4948,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:10:48.916210"
+    "scraped_at": "2026-12-25T19:38:24.028960"
   },
   {
     "label": "トイファクトリー",
@@ -12615,7 +12615,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:11:32.646747"
+    "scraped_at": "2026-12-25T19:39:13.050229"
   },
   {
     "label": "メルセデス S026",
@@ -18458,7 +18458,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:12:08.504042"
+    "scraped_at": "2026-12-25T19:39:53.273232"
   },
   {
     "label": "ベンツ S560",
@@ -19133,7 +19133,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:12:15.295869"
+    "scraped_at": "2026-12-25T19:40:00.812032"
   },
   {
     "label": "メルセデス S019 (2021〜)",
@@ -25945,7 +25945,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:12:54.609389"
+    "scraped_at": "2026-12-25T19:40:45.643762"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -28444,7 +28444,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:13:11.631803"
+    "scraped_at": "2026-12-25T19:41:05.243840"
   },
   {
     "label": "メルセデス S029 (2015〜)",
@@ -44927,7 +44927,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:14:46.439807"
+    "scraped_at": "2026-12-25T19:42:50.855821"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
@@ -46111,25 +46111,6 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "ＣＥＬＳＵＳ　ＡＵＴＯ　ＳＥＲＶＩＣＥ（セルサスオートサービス）車をお探しなら大阪、寝屋川市の“CELSUS AUTO SERVICE”へ！",
         "area": "大阪府寝屋川市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7514441239",
-        "detail_url": "",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.6万km",
-        "repair_history": "なし",
-        "inspection": "車検整備無",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
-        "area": "神奈川県横浜市港南区",
         "color": ""
       },
       {
@@ -47840,6 +47821,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "株式会社ビーアールコーポレーション（ＢＲ　ＣＯＲＰＯＲＡＴＩＯＮ）全国年間販売実績９００台以上！お車の事なら何でもお任せ下さい！お気軽にどうぞ！！",
         "area": "愛知県名古屋市港区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7514441239",
+        "detail_url": "",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.6万km",
+        "repair_history": "なし",
+        "inspection": "車検整備無",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
+        "area": "神奈川県横浜市港南区",
         "color": ""
       },
       {
@@ -49706,7 +49706,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:15:15.728724"
+    "scraped_at": "2026-12-25T19:43:23.596272"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
@@ -50305,16 +50305,16 @@
       },
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
-        "car_id": "AU7630028856",
+        "car_id": "AU7579033893",
         "detail_url": "",
-        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202602 弊社ユーザー下取り　ワンオーナー　新車保証継承　ガラススライディングルーフ　ナイトパッケージ　AMGラインパッケージ　アンビエントライト　360°カメラシステム　シートヒーター　アームレストヒーター",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/300/547/U00055300547/U00055300547_002L.JPG",
+        "title": "Gクラス G450d ローンチ エディション (ISG搭載モデル) ディーゼルターボ 4WD スライディングルーフ　本革シート　温冷機能付きカップホルダー　キーレス　ステアリングヒーター　Burmester 3Dサラウンドサウンドシステム　リラクゼーション機能　シートベンチレーター(前席)",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/077/651/U00055077651/U00055077651_001L.JPG",
         "total_price": "---",
         "base_price": "---",
-        "year": "2026(R08)",
-        "mileage": "0.4万km",
+        "year": "2024(R06)",
+        "mileage": "3.8万km",
         "repair_history": "なし",
-        "inspection": "2029(R11)年09月",
+        "inspection": "2027(R09)年09月",
         "warranty": "保証付",
         "displacement": "3000CC",
         "mission": "コラムMTモード付9AT",
@@ -50894,16 +50894,16 @@
       },
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
-        "car_id": "AU7579033893",
+        "car_id": "AU7630028856",
         "detail_url": "",
-        "title": "Gクラス G450d ローンチ エディション (ISG搭載モデル) ディーゼルターボ 4WD スライディングルーフ　本革シート　温冷機能付きカップホルダー　キーレス　ステアリングヒーター　Burmester 3Dサラウンドサウンドシステム　リラクゼーション機能　シートベンチレーター(前席)",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/077/651/U00055077651/U00055077651_001L.JPG",
+        "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202602 弊社ユーザー下取り　ワンオーナー　新車保証継承　ガラススライディングルーフ　ナイトパッケージ　AMGラインパッケージ　アンビエントライト　360°カメラシステム　シートヒーター　アームレストヒーター",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/300/547/U00055300547/U00055300547_002L.JPG",
         "total_price": "---",
         "base_price": "---",
-        "year": "2024(R06)",
-        "mileage": "3.8万km",
+        "year": "2026(R08)",
+        "mileage": "0.4万km",
         "repair_history": "なし",
-        "inspection": "2027(R09)年09月",
+        "inspection": "2029(R11)年09月",
         "warranty": "保証付",
         "displacement": "3000CC",
         "mission": "コラムMTモード付9AT",
@@ -61154,6 +61154,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-25T16:16:21.564826"
+    "scraped_at": "2026-12-25T19:44:38.994182"
   }
 ]
