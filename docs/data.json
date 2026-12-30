@@ -273,7 +273,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:01:05.855381"
+    "scraped_at": "2026-12-30T16:44:57.791961"
   },
   {
     "label": "キャンパー鹿児島",
@@ -3152,7 +3152,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:01:24.976035"
+    "scraped_at": "2026-12-30T16:45:22.333046"
   },
   {
     "label": "キャンピングカー",
@@ -5062,7 +5062,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:01:38.516592"
+    "scraped_at": "2026-12-30T16:45:39.606555"
   },
   {
     "label": "トイファクトリー",
@@ -12862,13 +12862,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:02:21.845657"
+    "scraped_at": "2026-12-30T16:46:34.736812"
   },
   {
     "label": "メルセデス S026",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&LP=ME_S026&SORT=2&CARC=ME_S026&YMIN=2015",
-    "total_count": "313",
-    "scraped_count": 313,
+    "total_count": "314",
+    "scraped_count": 314,
     "cars": [
       {
         "search_label": "メルセデス S026",
@@ -13366,6 +13366,25 @@
       },
       {
         "search_label": "メルセデス S026",
+        "car_id": "AU7644227925",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7644227925/index.html",
+        "title": "Vクラス V220 d ディーゼルターボ ナビ　地デジTV　全周囲カメラ　ACC　障害物センサー　レーンキープアシスト　ブラックレザーパワーシート　シートヒーター　両側スライドドア　電動リアゲート　ETC",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/349/612/U00055349612/U00055349612_001L.JPG",
+        "total_price": "278万円",
+        "base_price": "264万円",
+        "year": "2019(R01)",
+        "mileage": "4.4万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年07月",
+        "warranty": "保証付",
+        "displacement": "2100CC",
+        "mission": "コラムMTモード付7AT",
+        "shop_name": "ＤＥＳＴＩＮＯ 福岡店厳選されたハイクオリティなお車をリーズナブルプライスで提供しております。",
+        "area": "福岡県大野城市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S026",
         "car_id": "AU7453652755",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7453652755/index.html",
         "title": "Vクラス V220 d ディーゼルターボ 両側パワースライドドア　全方位カメラ　LEDヘッドライト　TV　純正ナビ　パワーシート　シートヒーター　パワーバックドア　パドルシフト　ETC",
@@ -13692,7 +13711,7 @@
         "car_id": "AU7598893471",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7598893471/index.html",
         "title": "Vクラス V220 d アバンギャルド ロング ディーゼルターボ ナビ　フルセグTV　ベージュレザーシート　パワーシート　シートヒーター　アンビエントライト　Burmesterサウンド　ACC　全周囲カメラ　障害物センサー　両側スライドドア　電動リアゲート　純正19インチAW　ETC",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/175/941/U00055175941/U00055175941_001L.JPG",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/175/941/U00055175941/U00055175941_002L.JPG",
         "total_price": "327万円",
         "base_price": "313万円",
         "year": "2016(H28)",
@@ -18819,7 +18838,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:02:57.265241"
+    "scraped_at": "2026-12-30T16:47:17.847379"
   },
   {
     "label": "ベンツ S560",
@@ -19513,7 +19532,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:03:04.112107"
+    "scraped_at": "2026-12-30T16:47:25.636204"
   },
   {
     "label": "メルセデス S019 (2021〜)",
@@ -26800,7 +26819,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:03:46.659404"
+    "scraped_at": "2026-12-30T16:48:16.321790"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -29470,13 +29489,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:04:03.723525"
+    "scraped_at": "2026-12-30T16:48:36.860488"
   },
   {
     "label": "メルセデス S029 (2015〜)",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&SORT=22&CARC=ME_S029&YMIN=2015",
-    "total_count": "879",
-    "scraped_count": 879,
+    "total_count": "880",
+    "scraped_count": 880,
     "cars": [
       {
         "search_label": "メルセデス S029 (2015〜)",
@@ -35073,7 +35092,7 @@
         "total_price": "1295万円",
         "base_price": "1280万円",
         "year": "2021(R03)",
-        "mileage": "4.2万km",
+        "mileage": "4.3万km",
         "repair_history": "なし",
         "inspection": "2028(R10)年11月",
         "warranty": "保証無",
@@ -42799,6 +42818,25 @@
       },
       {
         "search_label": "メルセデス S029 (2015〜)",
+        "car_id": "AU7643844946",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7643844946/index.html",
+        "title": "Gクラス G400d AMGライン ディーゼルターボ 4WD Mercedes-Benz Certified/2年保証/限定200台/チェリーウッドラゲッジフロア/プロフェッショナルスペアタイヤホルダー/プロフェッショナルラインエクステリア/プロフェッショナルルーフラック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/350/345/U00055350345/U00055350345_001L.JPG",
+        "total_price": "1996万円",
+        "base_price": "1980万円",
+        "year": "2023(R05)",
+        "mileage": "0.4万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年11月",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ大分 サーティファイドカーセンター大分県内唯一のメルセデス・ベンツ　サーティファイドカーセンター",
+        "area": "大分県大分市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス S029 (2015〜)",
         "car_id": "AU7405306115",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7405306115/index.html",
         "title": "Gクラス G450d AMGラインパッケージ (ISG) ディーゼルターボ 4WD MP202502 ワンオーナー　MANUFAKTURプログラム　MANUFAKTURプログラム・プラス　MANUFAKTURボディ同色スペアタイヤリング　ナイトパッケージ",
@@ -46181,13 +46219,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:05:40.401365"
+    "scraped_at": "2026-12-30T16:50:35.419833"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
     "url": "https://www.carsensor.net/usedcar/search.php?STID=CS210610&LP=AM_S022&SORT=2&CARC=AM_S022&YMIN=2019",
-    "total_count": "260",
-    "scraped_count": 260,
+    "total_count": "261",
+    "scraped_count": 261,
     "cars": [
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
@@ -46761,40 +46799,40 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7570043767",
+        "car_id": "AU7582797359",
         "detail_url": "",
-        "title": "Gクラス G63 4WD マヌファクトゥーアプログラム/AMGナイトパッケージ/21インチアルミホイール/360°カメラ/アンビエントライト64色/Burmesterサラウンドサウンド/本革ナッパレザー/MBUX/フルレザー仕様/リラクゼーション機能",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/035/637/U00055035637/U00055035637_002L.JPG",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 MANUFAKTURグリーンヘルマグノ/ガラススライディングルーフ/ステアリングヒーター/AMGカーボンエクステリアパッケージ/AMGナイトエクステリアパッケージ/Burmester3Dサウンド/AMGブラックブレーキキャリパー",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/098/326/U00055098326/U00055098326_001L.JPG",
         "total_price": "---",
         "base_price": "---",
-        "year": "2024(R06)",
-        "mileage": "3.5万km",
-        "repair_history": "なし",
-        "inspection": "車検整備付",
-        "warranty": "保証無",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
-        "area": "神奈川県川崎市麻生区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7514441239",
-        "detail_url": "",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.6万km",
+        "year": "2026(R08)",
+        "mileage": "0.1万km",
         "repair_history": "なし",
         "inspection": "車検整備無",
         "warranty": "保証付",
         "displacement": "4000CC",
         "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
-        "area": "神奈川県横浜市港南区",
+        "shop_name": "メルセデス・ベンツ世田谷南サーティファイドカーセンター店舗総在庫80台！環状八号線沿いの好立地で認定中古車をご覧頂けます。",
+        "area": "東京都世田谷区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7524357291",
+        "detail_url": "",
+        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_002L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.8万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年09月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
+        "area": "神奈川県横浜市鶴見区",
         "color": ""
       },
       {
@@ -47103,6 +47141,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7570043767",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7570043767/index.html",
+        "title": "Gクラス G63 4WD マヌファクトゥーアプログラム/AMGナイトパッケージ/21インチアルミホイール/360°カメラ/アンビエントライト64色/Burmesterサラウンドサウンド/本革ナッパレザー/MBUX/フルレザー仕様/リラクゼーション機能",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/035/637/U00055035637/U00055035637_002L.JPG",
+        "total_price": "2157万円",
+        "base_price": "2138万円",
+        "year": "2024(R06)",
+        "mileage": "3.5万km",
+        "repair_history": "なし",
+        "inspection": "車検整備付",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ新百合ヶ丘サーティファイドカーセンター◆オンライン商談キャンペーン",
+        "area": "神奈川県川崎市麻生区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7614146794",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7614146794/index.html",
         "title": "Gクラス G63 マヌファクトゥーア エディション 4WD 限定300台　AMGレザーエクスクルーシブパッケージ　AMGナイトパッケージ　AMGパフォーマンスステアリング　マットブラックペイント22AW　マグノダークオリーブグリーン　シートベンチレーター　リラクゼーション",
@@ -47346,44 +47403,6 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "タックス茨木インター買取専門店新車保証継承出来る車を多数取り扱っております。下取り買取もお任せください！",
         "area": "大阪府茨木市",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7582797359",
-        "detail_url": "",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 MANUFAKTURグリーンヘルマグノ/ガラススライディングルーフ/ステアリングヒーター/AMGカーボンエクステリアパッケージ/AMGナイトエクステリアパッケージ/Burmester3Dサウンド/AMGブラックブレーキキャリパー",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/098/326/U00055098326/U00055098326_001L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2026(R08)",
-        "mileage": "0.1万km",
-        "repair_history": "なし",
-        "inspection": "車検整備無",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ世田谷南サーティファイドカーセンター店舗総在庫80台！環状八号線沿いの好立地で認定中古車をご覧頂けます。",
-        "area": "東京都世田谷区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7524357291",
-        "detail_url": "",
-        "title": "Gクラス G63 ローンチ エディション (ISG搭載モデル) 4WD カーボンインテリアパッケージ　ナイトパッケージ　マヌファクトゥーアインテリアプラスパッケージ　マヌファクトゥーアプログラムプラスパッケージ　21インチアルミホイール　360度カメラシステム",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/876/255/U00054876255/U00054876255_002L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.8万km",
-        "repair_history": "なし",
-        "inspection": "2028(R10)年09月",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ横浜東サーティファイドカーセンター全国ご納車可能！2年保証付き！実質年率2.9%～（ローン）ご案内可能でございます!",
-        "area": "神奈川県横浜市鶴見区",
         "color": ""
       },
       {
@@ -48524,6 +48543,25 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "Ｍｅｒｃｉ",
         "area": "京都府京都市伏見区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7514441239",
+        "detail_url": "",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.6万km",
+        "repair_history": "なし",
+        "inspection": "車検整備無",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
+        "area": "神奈川県横浜市港南区",
         "color": ""
       },
       {
@@ -50675,6 +50713,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7643844929",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7643844929/index.html",
+        "title": "Gクラス G63 (ISG) 4WD MP202601",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/350/352/U00055350352/U00055350352_001L.JPG",
+        "total_price": "4300万円",
+        "base_price": "4250万円",
+        "year": "2026(R08)",
+        "mileage": "76km",
+        "repair_history": "なし",
+        "inspection": "2029(R11)年10月",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "守田輸送",
+        "area": "石川県金沢市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU7567351588",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7567351588/index.html",
         "title": "Gクラス G63 4WD BRABUSVer/左ハンドル/正規D車/",
@@ -51131,13 +51188,13 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:06:09.628802"
+    "scraped_at": "2026-12-30T16:51:10.548999"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
     "url": "https://www.carsensor.net/usedcar/bME/s029/index.html?YMIN=2020&LP=ME_S029&SORT=2",
-    "total_count": "612",
-    "scraped_count": 612,
+    "total_count": "613",
+    "scraped_count": 613,
     "cars": [
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
@@ -52459,7 +52516,7 @@
         "total_price": "1295万円",
         "base_price": "1280万円",
         "year": "2021(R03)",
-        "mileage": "4.2万km",
+        "mileage": "4.3万km",
         "repair_history": "なし",
         "inspection": "2028(R10)年11月",
         "warranty": "保証無",
@@ -59786,6 +59843,25 @@
       },
       {
         "search_label": "メルセデス ME_S029 (2020〜)",
+        "car_id": "AU7643844946",
+        "detail_url": "https://www.carsensor.net/usedcar/detail/AU7643844946/index.html",
+        "title": "Gクラス G400d AMGライン ディーゼルターボ 4WD Mercedes-Benz Certified/2年保証/限定200台/チェリーウッドラゲッジフロア/プロフェッショナルスペアタイヤホルダー/プロフェッショナルラインエクステリア/プロフェッショナルルーフラック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/350/345/U00055350345/U00055350345_001L.JPG",
+        "total_price": "1996万円",
+        "base_price": "1980万円",
+        "year": "2023(R05)",
+        "mileage": "0.4万km",
+        "repair_history": "なし",
+        "inspection": "2028(R10)年11月",
+        "warranty": "保証付",
+        "displacement": "3000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ大分 サーティファイドカーセンター大分県内唯一のメルセデス・ベンツ　サーティファイドカーセンター",
+        "area": "大分県大分市",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデス ME_S029 (2020〜)",
         "car_id": "AU7116004535",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU7116004535/index.html",
         "title": "Gクラス G450d ローンチ エディション (ISG搭載モデル) ディーゼルターボ 4WD ローンチエディション",
@@ -62769,6 +62845,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T10:07:17.562061"
+    "scraped_at": "2026-12-30T16:52:32.916548"
   }
 ]
