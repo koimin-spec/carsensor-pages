@@ -273,7 +273,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:44:57.791961"
+    "scraped_at": "2026-12-30T20:35:38.637932"
   },
   {
     "label": "キャンパー鹿児島",
@@ -3152,7 +3152,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:45:22.333046"
+    "scraped_at": "2026-12-30T20:36:01.233183"
   },
   {
     "label": "キャンピングカー",
@@ -5062,7 +5062,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:45:39.606555"
+    "scraped_at": "2026-12-30T20:36:18.060110"
   },
   {
     "label": "トイファクトリー",
@@ -12862,7 +12862,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:46:34.736812"
+    "scraped_at": "2026-12-30T20:37:06.604383"
   },
   {
     "label": "メルセデス S026",
@@ -18838,7 +18838,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:47:17.847379"
+    "scraped_at": "2026-12-30T20:37:45.343467"
   },
   {
     "label": "ベンツ S560",
@@ -19532,7 +19532,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:47:25.636204"
+    "scraped_at": "2026-12-30T20:37:52.569087"
   },
   {
     "label": "メルセデス S019 (2021〜)",
@@ -26819,7 +26819,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:48:16.321790"
+    "scraped_at": "2026-12-30T20:38:39.760894"
   },
   {
     "label": "メルセデス S019 ロング (2021〜)",
@@ -29489,7 +29489,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:48:36.860488"
+    "scraped_at": "2026-12-30T20:39:00.171633"
   },
   {
     "label": "メルセデス S029 (2015〜)",
@@ -46219,7 +46219,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:50:35.419833"
+    "scraped_at": "2026-12-30T20:40:50.091797"
   },
   {
     "label": "メルセデスAMG Gクラス (2019〜)",
@@ -47977,6 +47977,25 @@
       },
       {
         "search_label": "メルセデスAMG Gクラス (2019〜)",
+        "car_id": "AU7514441239",
+        "detail_url": "",
+        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
+        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
+        "total_price": "---",
+        "base_price": "---",
+        "year": "2025(R07)",
+        "mileage": "0.6万km",
+        "repair_history": "なし",
+        "inspection": "車検整備無",
+        "warranty": "保証付",
+        "displacement": "4000CC",
+        "mission": "コラムMTモード付9AT",
+        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
+        "area": "神奈川県横浜市港南区",
+        "color": ""
+      },
+      {
+        "search_label": "メルセデスAMG Gクラス (2019〜)",
         "car_id": "AU6308126990",
         "detail_url": "https://www.carsensor.net/usedcar/detail/AU6308126990/index.html",
         "title": "Gクラス G63 4WD Gマヌファクトゥーアプログラムプラス　マットブラック21inchアルミホイール　ナイトパッケージ仕様　ベンガルレッドシート",
@@ -48543,25 +48562,6 @@
         "mission": "コラムMTモード付9AT",
         "shop_name": "Ｍｅｒｃｉ",
         "area": "京都府京都市伏見区",
-        "color": ""
-      },
-      {
-        "search_label": "メルセデスAMG Gクラス (2019〜)",
-        "car_id": "AU7514441239",
-        "detail_url": "",
-        "title": "Gクラス G63 (ISG) 4WD MP202601 ナッパーレザー/アンビエントライト/アームレストヒーター/MBUXARナビゲーション/Burmester3Dサラウンドサウンドシステム/ステアリングヒーター/イルミネーテッドステップカバー/オフロードトラック",
-        "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/843/582/U00054843582/U00054843582_002L.JPG",
-        "total_price": "---",
-        "base_price": "---",
-        "year": "2025(R07)",
-        "mileage": "0.6万km",
-        "repair_history": "なし",
-        "inspection": "車検整備無",
-        "warranty": "保証付",
-        "displacement": "4000CC",
-        "mission": "コラムMTモード付9AT",
-        "shop_name": "メルセデス・ベンツ港南台サーティファイドカーセンターMercedes-Benz Dealer Award 2024 優秀販売店賞受賞★☆★",
-        "area": "神奈川県横浜市港南区",
         "color": ""
       },
       {
@@ -51188,7 +51188,7 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:51:10.548999"
+    "scraped_at": "2026-12-30T20:41:22.282271"
   },
   {
     "label": "メルセデス ME_S029 (2020〜)",
@@ -62845,6 +62845,6 @@
       }
     ],
     "error": null,
-    "scraped_at": "2026-12-30T16:52:32.916548"
+    "scraped_at": "2026-12-30T20:42:36.625006"
   }
 ]
